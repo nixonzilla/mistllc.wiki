@@ -104,13 +104,13 @@ We are committed to fostering an open and inclusive environment. All participant
 MISTLLC offers a range of features designed to bring the MIST community together:
 - **Discussion Platforms:** Join forums to discuss music, ideas, and collaborations with other fans and MIST artists.
 - **Audio Files:** Stream or download exclusive tracks, remixes, and unreleased material from the MIST catalog.
-- **Merchandise Store:** Explore and purchase MIST-branded merchandise, including clothing, vinyl records, and more.
+- **Merchandise Store:** Explore and purchase MISTLLC-branded merchandise, including clothing, vinyl records, and more.
 - **Interactive Community:** Share your ideas directly with the record label and engage in Q&A sessions with artists and producers.
 
 ## Community
 Join our growing community to connect with like-minded individuals and stay updated on the latest developments:
 - [Discussion Forum](https://github.com/nixonzilla/mistllc/discussions): Share your thoughts, ask questions, and contribute to ongoing discussions.
-- [Discord Server](https://discord.gg/xhMsK7xa): Chat with other community members and MIST team members in real-time.
+- [Discord Server](https://discord.gg/xhMsK7xa): Chat with other community members and MISTLLC team members in real-time.
 
 ## License
 This project is licensed under the [Apache License](LICENSE). Feel free to use, modify, and distribute the code within the terms of this license.
